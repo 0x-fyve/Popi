@@ -1,4 +1,3 @@
-.env
 __pycache__/
 *.py[cod]
 *.sqlite3
@@ -8,7 +7,6 @@ media/
 staticfiles/
 
 # IDE
-.vscode/
 .idea/
 
 # OS
@@ -18,3 +16,9 @@ Thumbs.db
 # Python cache
 .pytest_cache/
 .mypy_cache/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules

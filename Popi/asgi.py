@@ -16,6 +16,8 @@ from channels.routing import ProtocolTypeRouter, URLRouter
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "Popi.settings")
 
 from rooms.routing import websocket_urlpatterns
+import utils.transport
+import utils.session
 #from rooms.middleware import CookieJWTMiddleware
 
 
